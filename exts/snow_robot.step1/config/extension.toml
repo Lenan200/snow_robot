@@ -1,0 +1,13 @@
+[package]
+version = "0.1.0"
+title = "Snow Robot - Step 1"
+description = "Snow-clearing robot arm - step 1: scene and arm reach visualisation."
+category = "Robotics"
+keywords = ["robotics", "snow", "manipulator"]
+
+[dependencies]
+"isaacsim.examples.base" = {}
+"isaacsim.examples.browser" = {}
+
+[[python.module]]
+name = "snow_robot.step1"
