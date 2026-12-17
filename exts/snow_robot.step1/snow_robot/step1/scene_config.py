@@ -3,6 +3,7 @@
 Scene axes (inside /World/scene): origin on the ground under the robot base centre,
 +X up the stairs, +Y = left (seen from the bottom of the stairs, facing up), +Z up.
 The whole scene is rotated by scene_yaw_deg about the world Z axis.
+Used by the Isaac Sim tile (sample.py) and by the Newton MPM script (scripts/snow_mpm.py).
 Edit a value, press Ctrl+S, then LOAD the tile again (hot reload).
 """
 from dataclasses import dataclass
@@ -31,6 +32,9 @@ class SceneConfig:
     bin_floor_cm: float = 10.0     # floor thickness - D-110
     bin_gap_cm: float = 0.0        # gap between bin outer wall and the right flank (0 = against it)
     bin_step_index: int = 2        # bin centred on this step's depth - D-112
+    # Snow layer (Newton MPM script only) - sub-step 1.2b, N1 / N2
+    snow_on_steps: tuple = (1, 2, 3)  # steps covered with snow
+    snow_depth_cm: float = 5.0        # layer thickness on top of each step
     # Distant light intensity (value from the NVIDIA Isaac Sim quickstart)
     light_intensity: float = 300.0
 

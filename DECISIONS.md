@@ -40,3 +40,7 @@
   +X up the stairs, +Y = left, +Z up.
 - D-113: All scene objects under /World/scene, rotated 180 deg about Z (scene_yaw_deg, option R1).
   Stairs coloured with a gradient from #C9B6F2 (bottom) to #EDE6FF (top); base and bin default grey.
+- D-114: Snow (sub-step 1.2b) = Newton implicit MPM in Isaac Lab 3.0, script scripts/snow_mpm.py
+  (./isaaclab.sh -p) rebuilding stairs, base and bin from the same scene_config.py (option P1);
+  5 cm of snow on the 3 steps; material = defaults of Newton's example_mpm_snow_ball.py.
+  Arm for sub-step 1.3 = SO-101 (confirms D-102); PAROL6 kept as a candidate for step 2.
