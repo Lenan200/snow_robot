@@ -23,3 +23,20 @@
   1.4 reach check (Cartesian keyboard control)
 - D-106: Examples base class = isaacsim.examples.base.base_sample_experimental.BaseSample,
   the only base sample shipped with Isaac Sim 6.2.
+
+## Step 1.2
+- D-104 (revised by D-111): snow = granular particles, in a separate sub-step 1.2b
+  (PhysX PBD or Newton MPM, to be decided).
+- D-107, D-108: superseded by D-112.
+- D-109: Dimensions in a scene_config.py dataclass (M2a); bin = open box of 5 static walls (M3a).
+- D-110: Bin 40 x 30 x 20 cm are inner dimensions; walls and floor 10 cm thick.
+- D-111: Objects created with the Isaac Sim core experimental API driven by scene_config.py (M1a);
+  local GroundPlane (G2); live tuning by hot reload + Property panel (H1 + H3); no snow in 1.2.
+- D-112: Layout v2 (left/right seen from the bottom of the stairs, facing up): straight staircase
+  of 3 steps, each 90 (width) x 38 (depth) x 18 (rise) cm; robot base 30 x 30 cm footprint on the
+  ground, against the left flank, centred on the middle step's depth, top level with the middle
+  step's top; bin on the ground against the right flank, centred on the middle step's depth,
+  40 cm side parallel to the steps. Scene axes: origin on the ground under the robot base centre,
+  +X up the stairs, +Y = left, +Z up.
+- D-113: All scene objects under /World/scene, rotated 180 deg about Z (scene_yaw_deg, option R1).
+  Stairs coloured with a gradient from #C9B6F2 (bottom) to #EDE6FF (top); base and bin default grey.

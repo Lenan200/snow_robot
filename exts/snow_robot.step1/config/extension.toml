@@ -8,6 +8,10 @@ keywords = ["robotics", "snow", "manipulator"]
 [dependencies]
 "isaacsim.examples.base" = {}
 "isaacsim.examples.browser" = {}
+"isaacsim.core.experimental.materials" = {}
+"isaacsim.core.experimental.objects" = {}
+"isaacsim.core.experimental.prims" = {}
+"isaacsim.core.experimental.utils" = {}
 
 [[python.module]]
 name = "snow_robot.step1"
